@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Βιογραφία Αθλητή Στίβου</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <h1>Μίλτος Τεντόγλου</h1>
+        <p>Βιογραφία Αθλητή Στίβου</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <ul>
+            <li onclick="loadSection('bio')">Βιογραφία</li>
+            <li onclick="loadSection('photos')">Φωτογραφίες</li>
+            <li onclick="loadSection('awards')">Διακρίσεις</li>
+            <li onclick="loadSection('links')">Σύνδεσμοι</li>
+            <li onclick="loadSection('admin')">Διαχείριση</li>
+        </ul>
+        <div style="clear: both;"></div>
+    </nav>
+
+    <!-- ASIDE -->
+    <aside>
+
+        <!-- ΒΙΟΓΡΑΦΙΑ -->
+        <div id="aside-bio" class="aside-section">
+            <h3>Βιογραφία</h3>
+            <ul>
+                <li onclick="loadBio('early')">Παιδικά Χρόνια</li>
+                <li onclick="loadBio('career')">Αθλητική Καριέρα</li>
+                <li onclick="loadBio('today')">Σήμερα</li>
+            </ul>
+        </div>
+
+        <!-- ΦΩΤΟΓΡΑΦΙΕΣ -->
+        <div id="aside-photos" class="aside-section hidden">
+            <h3>Φωτογραφίες</h3>
+            <ul>
+                <li onclick="loadPhotos('training')">Προπόνηση</li>
+                <li onclick="loadPhotos('games')">Αγώνες</li>
+            </ul>
+        </div>
+
+        <!-- ΔΙΑΚΡΙΣΕΙΣ -->
+        <div id="aside-awards" class="aside-section hidden">
+            <h3>Διακρίσεις</h3>
+            <ul>
+                <li onclick="loadAwards('all')">Όλες</li>
+            </ul>
+        </div>
+
+        <!-- ΣΥΝΔΕΣΜΟΙ -->
+        <div id="aside-links" class="aside-section hidden">
+            <h3>Σύνδεσμοι</h3>
+            <ul>
+                <li onclick="loadLinks('videos')">Βίντεο</li>
+                <li onclick="loadLinks('interviews')">Συνεντεύξεις</li>
+            </ul>
+        </div>
+
+        <!-- ΔΙΑΧΕΙΡΙΣΗ -->
+        <div id="aside-admin" class="aside-section hidden">
+            <h3>Διαχείριση</h3>
+            <ul>
+                <li onclick="showLogin()">Σύνδεση</li>
+                <li onclick="logout()">Αποσύνδεση</li>
+
+            </ul>
+        </div>
+
+        <div id="admin-menu" class="aside-section hidden">
+           <h3>μενού Διαχείρισης</h3>
+           <ul>
+                <li><a href="#" onclick="loadAwards()">Διακρίσεις</a></li>
+                <li><a href="#" onclick="showAwardsForm()">➕ Προσθήκη Διάκρισης</a></li>
+                <li><a href="#" onclick="loadLinks()">Σύνδεσμοι</a></li>
+                <li><a href="#" onclick="showLinkForm()">➕ Προσθήκη Συνδέσμου</a></li>
+           </ul>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+        <h2>Καλώς ήρθατε</h2>
+        <p>Επιλέξτε ενότητα από το κεντρικό μενού.</p>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 – Εργασία Τεχνολογίες Διαδικτύου</p>
+    </footer>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
